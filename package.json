@@ -1,0 +1,27 @@
+{
+  "name": "polite-scraper",
+  "version": "1.0.0",
+  "description": "A polite web scraper built with Node.js",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "web-scraping",
+    "nodejs",
+    "cheerio",
+    "axios"
+  ],
+  "author": "Hardik Arora",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.19.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14",
+    "p-limit": "^7.3.1",
+    "robots-parser": "^3.0.1"
+  }
+}
